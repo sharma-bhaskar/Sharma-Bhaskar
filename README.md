@@ -2,7 +2,7 @@
 
 **Staff Engineer · Founder · Functional Programming Practitioner**
 
-I've spent 10 years designing and operating systems that don't fall over — distributed event-driven platforms at scale, across fintech, logistics, and AI. Currently building an AI-first security platform  [Aegis-KMS](https://github.com/sharma-bhaskar/aegis-kms), an open-source KMIP-compliant key manager built for AI agent workloads.
+I've spent 11+ years designing and operating systems that don't fall over — distributed event-driven platforms at scale, across fintech, logistics, and AI. Currently building an AI-first security platform  [Aegis-KMS](https://github.com/sharma-bhaskar/aegis-kms), an open-source KMIP-compliant key manager built for AI agent workloads.
 
 ---
 
