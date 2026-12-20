@@ -22,6 +22,7 @@ I've spent 11+ years designing and operating systems that don't fall over — di
 | [aegis-kms](https://github.com/sharma-bhaskar/aegis-kms) | KMIP-compliant KMS embeddable as a library or standalone server — with first-class AI agent identity support |
 | [mobile-sec-lab](https://github.com/sharma-bhaskar/mobile-sec-lab) | Defensive mobile security research platform — read-only Android assessment and a memory-safe zero-interaction input-processing lab |
 | [sig](https://github.com/sharma-bhaskar/sig) | Typelevel-native runtime for LLM agents in Scala 3 and Cats Effect — inspectable, bounded, cancellable and replayable agent runs (pre-release) |
+| [VoiceDetection](https://github.com/sharma-bhaskar/VoiceDetection) | Explainable mental-health risk scoring from conversational text — sentiment, emotions, cognitive distortions and context signals, with Hinglish support |
 
 ---
 
